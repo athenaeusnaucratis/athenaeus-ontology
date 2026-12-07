@@ -1,0 +1,11 @@
+# /athenaeus/ — Athenaeus, an open ontology of culinary substances and techniques.
+# Redirects every path under https://w3id.org/athenaeus/ to the same path on
+# https://athenaeus.ai/, which serves a page to people and RDF to machines.
+#
+# Contact:
+#   Name: <YOUR NAME AS YOU WANT IT SHOWN>
+#   Email: contact@athenaeum-deipnon.com
+#   GitHub: athenaeusnaucratis
+
+RewriteEngine on
+RewriteRule ^(.*)$ https://athenaeus.ai/$1 [R=302,L]
